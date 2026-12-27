@@ -1,0 +1,58 @@
+root z bracket x 10^25 2492757367519367057951903 2492757367519367057951904
+area bracket x 10^25 661347643109525656714847 661347643109525656714848
+algebraic triples 560 active 28 boundary 8
+dual vectors 62 max weight sum x 10^10 3900192557660
+upper bound for max residual x 10^10 15
+rational doubled area numerator 132269528621905129532202971703660441 denominator 1000000000000000000000000000000000000
+rational minimum area 132269528621905129532202971703660441/2000000000000000000000000000000000000
+OK
+15-point exact root doubled area centre x 10^80 14007904425681719615898610362812776381113837593551795343030793550956268534664827
+radius 10^-72, contraction verified
+triples 455 active 25 boundary 6
+dual vectors 58 upper residual x 10^10 16
+rational doubled area numerator 14007904425681719615898610362812776381113837593551795343030793538001721697159983358167514899047622719401225196128672108144266879 denominator 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+increase over 40-decimal witness x 10^45 52510 (floor)
+OK
+OK: epsilon=1/5000, doubled-area deficit <= 5e-9, final distance < 1/2048
+0 1
+1 64
+2 1713
+3 7043
+4 1663
+5 566
+6 569
+7 1191
+8 1760
+9 2711
+10 5508
+11 5682
+12 7299
+13 6300
+14 8438
+15 5082
+16 5265
+17 2321
+18 227
+19 0
+20 0
+21 0
+22 0
+23 0
+complete 63403 local 461
+complete 1107193 binary nodes, depth 113, local 473, test list 184
+Lean (version 4.0.0, commit ec941735c80d, Release)
+'Disk15.sizeAndDisk' does not depend on any axioms
+'Disk15.cardinality' does not depend on any axioms
+'Disk15.allTriples' does not depend on any axioms
+'Disk15.attained' does not depend on any axioms
+'Disk15.decimalComparison' does not depend on any axioms
+'Disk16.sizeAndDisk' does not depend on any axioms
+'Disk16.cardinality' does not depend on any axioms
+'Disk16.allTriples' does not depend on any axioms
+'Disk16.attained' does not depend on any axioms
+'Disk16.decimalComparison' does not depend on any axioms
+Rejected changed input: check.py AssertionError
+Rejected changed input: check15.py AssertionError
+Rejected changed input: independent.bin unresolved box
+Rejected changed input: Disk16.lean error:
+All requested checks passed.
